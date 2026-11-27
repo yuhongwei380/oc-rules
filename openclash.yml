@@ -139,7 +139,7 @@ proxy-groups:
   - {name: 🌐 全部节点, type: select, include-all: true, filter: "^((?!(直连|Traffic|Expire|剩余|重置|到期|延迟|过期)).)*$"}
   - {name: 🍀 Google & Gemini, type: select, client-fingerprint: chrome, proxies: [ 🔯 跨区故转-Google, 🔯 美国故转, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点, 直连]}
   - {name: 🤖 AI Services, type: select, client-fingerprint: chrome, proxies: [ 🔯 美国故转AI, 🔯 美国故转, ♻️ 美国自动, 🇺🇲 美国节点, ♻️ 日本自动, ♻️ 狮城自动, 🌐 全部节点]}
-  - {name: 🏢 Company, type: select, client-fingerprint: chrome, proxies: [ 🔯 日本故转, 🔯 美国故转, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点]}
+  - {name: 🏢 Proxy, type: select, client-fingerprint: chrome, proxies: [ 🔯 日本故转, 🔯 美国故转, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点]}
   - {name: 🗽 US-Proxy, type: select, client-fingerprint: chrome, proxies: [ 🔯 美国故转, ♻️ 美国自动, 🇺🇲 美国节点, ♻️ 日本自动, ♻️ 狮城自动, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🌐 全部节点]}
   - {name: 👨🏿‍💻 GitHub, type: select, proxies: [ 🔯 跨区故转, 🔯 美国故转, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点, 直连]}
   - {name: 📹 YouTube, type: select, proxies: [ 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点, 直连]}
@@ -183,7 +183,7 @@ rules:
   - RULE-SET,direct_inc,DIRECT
 
   - RULE-SET,us_proxy_inc,🗽 US-Proxy
-  - RULE-SET,proxy_inc, 🏢 Company
+  - RULE-SET,proxy_inc, 🏢 Proxy
   
   
   # 【合并匹配】：OpenAI, Copilot, Cursor 及通用 AI 统统指向 🤖 AI Services
