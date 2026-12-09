@@ -166,7 +166,7 @@ proxy-groups:
   - {name: ♻️ 香港自动, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?i)^(?=.*(港|HK|Hong))(?!(.*(台|日|韩|新|美))).*$"}
   - {name: ♻️ 日本自动, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?=.*(日|JP|(?i)Japan|c22s4))^((?!(us|港|台|韩|新|美)).)*$"}
   - {name: ♻️ 狮城自动, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?=.*(新加坡|坡|狮城|SG|Singapore))^((?!(港|台|韩|日|美)).)*$"}
-  - {name: ♻️ 美国自动, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?=.*(US|us|(?i)States|America))^((?!(港|台|日|韩|新)).)*$"}
+  - {name: ♻️ 美国自动, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?=.*(US|us|美国|(?i)States|America))^((?!(港|台|日|韩|新)).)*$"}
   - {name: ♻️ 美国自动AI, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?=.*(US|us|(?i)States|America))^((?!(港|台|日|韩|新)).)*$"}
   - {name: ♻️ 美国自动-机场, type: url-test, url: https://www.gstatic.com/generate_204, client-fingerprint: chrome, interval: 30, timeout: 1000, max-failed-times: 3, tolerance: 50, include-all: true, filter: "(?=.*(美|c22s2|c22s3|(?i)States|America))^((?!(港|台|日|韩|新|us-vps)).)*$"}
   
@@ -175,7 +175,7 @@ proxy-groups:
   - {name: 🇯🇵 日本节点, type: select, client-fingerprint: chrome, include-all: true, filter: "(?=.*(日|JP|(?i)Japan|c22s4))^((?!(us|港|台|韩|新|美)).)*$"}
   - {name: 🇸🇬 狮城节点, type: select, client-fingerprint: chrome, include-all: true, filter: "(?i)新加坡|坡|狮城|sg|SG|Singapore"}
   - {name: 🇺🇲 美国节点AI, type: select, client-fingerprint: chrome, include-all: true, filter: "(?i)US|us|unitedstates|united states|us-vps|c22s1|c22s2|c22s3|c22s801"}
-  - {name: 🇺🇲 美国节点, type: select, client-fingerprint: chrome, include-all: true, filter: "(?i)US|us|unitedstates|united states|us-vps|c22s1|c22s2|c22s3|c22s801"}
+  - {name: 🇺🇲 美国节点, type: select, client-fingerprint: chrome, include-all: true, filter: "(?i)US|us|美国|unitedstates|united states|us-vps|c22s1|c22s2|c22s3|c22s801"}
   - {name: NL 荷兰节点, type: select, client-fingerprint: chrome, include-all: true, filter: "(?i)c22s5"}
 
 # 规则匹配
@@ -187,6 +187,7 @@ rules:
   
   
   # 【合并匹配】：OpenAI, Copilot, Cursor 及通用 AI 统统指向 🤖 AI Services
+  - RULE-SET,antigravity,🤖 AI Services
   - RULE-SET,google_domain,🍀 Google & Gemini
   - RULE-SET,google_gemini_domain,🍀 Google & Gemini
   - RULE-SET,openai,🤖 AI Services
@@ -230,6 +231,7 @@ rule-providers:
   direct_inc: { <<: *class, url: "https://raw.githubusercontent.com/yuhongwei380/oc-rules/main/direct.list"}
   
   # AI 规则集
+  antigravity: { <<: *class, url: "https://raw.githubusercontent.com/zfdang/clash-ruleset-ai-providers/main/rules/antigravity.yaml"}
   anthropic: { <<: *domain, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/anthropic.mrs"}
   copilot: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.mrs"}
   openai: { <<: *domain, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/openai.mrs"}
