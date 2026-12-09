@@ -3,6 +3,7 @@
 
 
 #CUSTOM
+DOMAIN-SUFFIX,us-west-2.openai.azure.com
 DOMAIN-SUFFIX,aicode.googleapis.com
 DOMAIN-SUFFIX,ab.chatgpt.com
 DOMAIN-SUFFIX,persistent.oaistatic.com
