@@ -5,7 +5,6 @@
 #CUSTOM
 DOMAIN-SUFFIX,us-west-2.openai.azure.com
 DOMAIN-SUFFIX,ab.chatgpt.com
-DOMAIN-SUFFIX,persistent.oaistatic.com
 DOMAIN-SUFFIX,cupertino.gov
 DOMAIN-SUFFIX,giftly.com
 DOMAIN-SUFFIX,bestbuy.demdex.net
