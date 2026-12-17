@@ -24,6 +24,7 @@ DST-PORT,5349,DIRECT
 
 
 #custom-domain
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,persistent.oaistatic.com
 DOMAIN-SUFFIX,kaspersky.com
 DOMAIN-SUFFIX,epicgames.dev
