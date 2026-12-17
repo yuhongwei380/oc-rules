@@ -3,6 +3,7 @@
 
 
 #CUSTOM
+DOMAIN-SUFFIX,nebula-graph.atlassian.net
 DOMAIN-SUFFIX,us-west-2.openai.azure.com
 DOMAIN-SUFFIX,ab.chatgpt.com
 DOMAIN-SUFFIX,cupertino.gov
