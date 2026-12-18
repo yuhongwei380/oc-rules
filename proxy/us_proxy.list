@@ -3,6 +3,8 @@
 
 
 #CUSTOM
+DOMAIN-SUFFIX,cloud.nebula-graph.io
+DOMAIN-SUFFIX,cloud-cdn.nebula-cloud.io
 DOMAIN-SUFFIX,nebula-graph.atlassian.net
 DOMAIN-SUFFIX,us-west-2.openai.azure.com
 DOMAIN-SUFFIX,ab.chatgpt.com
