@@ -3,6 +3,7 @@
 
 
 #CUSTOM
+DOMAIN-SUFFIX,us-west-2.amazonaws.com
 DOMAIN-SUFFIX,cloud.nebula-graph.io
 DOMAIN-SUFFIX,cloud-cdn.nebula-cloud.io
 DOMAIN-SUFFIX,nebula-graph.atlassian.net
