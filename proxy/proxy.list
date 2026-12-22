@@ -25,8 +25,6 @@ DOMAIN-SUFFIX,dl.min.io
 DOMAIN-SUFFIX,cmake.org
 DOMAIN-SUFFIX,cloud-docs.nebula-graph.io
 DOMAIN-SUFFIX,iij.ad.jp
-#DOMAIN-SUFFIX,ssrdog.com
-DOMAIN-SUFFIX,aws.amazon.com
 DOMAIN-SUFFIX,terraform.io
 DOMAIN-SUFFIX,kitware.com
 DOMAIN-SUFFIX,genspark.ai
