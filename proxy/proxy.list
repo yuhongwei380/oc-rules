@@ -17,7 +17,6 @@ DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,networkradius.com
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,gamma.app
-DOMAIN-SUFFIX,us-east-2.amazonaws.com
 DOMAIN-SUFFIX,cloudfront.net #atlassian.net的cdn
 DOMAIN-SUFFIX,rustup.rs
 DOMAIN-SUFFIX,gusto.com
